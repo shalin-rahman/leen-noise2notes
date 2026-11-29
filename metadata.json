@@ -1,0 +1,6 @@
+{
+  "name": "SwaraScript - Relative Pitch Musicology & Notation Transcriber",
+  "description": "Expert musicologist transcriber converting songs and lyrics into clean relative JSON notation for Bilawal Thaat with pitch octave calculations and audio playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
